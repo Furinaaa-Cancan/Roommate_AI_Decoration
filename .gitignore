@@ -66,3 +66,6 @@ frontend/public/payment/*.jpeg
 /backend/static/uploads/
 /backend/data/app.db
 /backend/data/app.db-*
+
+# Local copy of an uploaded photo
+/backend/test_images/input/2a20c4eac3453b1caff1bb904719bb36.png

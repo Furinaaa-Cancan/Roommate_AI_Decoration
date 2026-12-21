@@ -10,7 +10,7 @@ Git ignores the following local files. Review `git status --short` before commit
 | `backend/data/app.db` and its sidecar files | Local SQLite records |
 | `frontend/public/payment/` | Checkout QR images supplied by the operator |
 
-The two original root-level JPGs are also excluded by name in [.gitignore](../../.gitignore). Earlier commits can still contain files that are now ignored.
+The two original root-level JPGs and a duplicate upload in the test directory are excluded by name in [.gitignore](../../.gitignore). Keep copies outside the repository when sharing the project.
 
 ## Before sharing or deploying
 
