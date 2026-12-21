@@ -1,25 +1,33 @@
-# Roommate AI
+![Roommate AI — French vintage interior with a wrought-iron staircase and green velvet seating](docs/00-Overview/images/roommate-cover.png)
 
-Upload a photo of an unfinished room, compare interior styles, and change individual surfaces or furniture without starting over.
+<p align="center">
+  <a href="docs/00-Overview/gallery.md">View gallery</a>
+  &nbsp;&nbsp; / &nbsp;&nbsp;
+  <a href="docs/01-Setup/local-development.md">Get started</a>
+  &nbsp;&nbsp; / &nbsp;&nbsp;
+  <a href="docs/03-Privacy/local-files.md">Privacy</a>
+</p>
 
-[Get started](docs/01-Setup/local-development.md) · [View examples](docs/00-Overview/gallery.md) · [Privacy guide](docs/03-Privacy/local-files.md)
+<p align="center">
+  <strong>Roommate AI</strong> turns a room photo into a set of interior design concepts.<br>
+  Compare finishes, change the furniture, or refine a single detail.
+</p>
 
-| Wabi-sabi | French vintage |
-| --- | --- |
-| ![Wabi-sabi interior](docs/00-Overview/images/wabi-sabi.jpg) | ![French vintage interior](docs/00-Overview/images/french-vintage.jpg) |
+![The same stair hall before renovation, with natural wood and plaster, and with classic paneling](docs/00-Overview/images/roommate-studies.png)
 
-## Run locally
+<details>
+<summary><strong>Run locally</strong> &nbsp;·&nbsp; Next.js &amp; FastAPI</summary>
 
-Follow the [setup guide](docs/01-Setup/local-development.md) to install dependencies and configure your API key. Then start both services from the repository root in separate terminals.
+Follow the [setup guide](docs/01-Setup/local-development.md) to install dependencies and configure your API key. Open two terminals at the repository root.
 
-**FastAPI** · With the Python environment active
+**API** · Activate the Python environment, then run
 
 ```bash
 cd backend
 python -m uvicorn main:app --reload
 ```
 
-**Next.js**
+**Web app**
 
 ```bash
 cd frontend
@@ -27,3 +35,5 @@ npm run dev
 ```
 
 Open [localhost:3000](http://localhost:3000). Image generation sends photos to an external provider and may incur charges.
+
+</details>
