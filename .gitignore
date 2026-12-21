@@ -60,3 +60,9 @@ d971ba76018d4b1f6aba32bde295b617.jpg
 frontend/public/payment/*.jpg
 frontend/public/payment/*.png
 frontend/public/payment/*.jpeg
+
+# Generated images and local database files
+/backend/static/masks/
+/backend/static/uploads/
+/backend/data/app.db
+/backend/data/app.db-*
